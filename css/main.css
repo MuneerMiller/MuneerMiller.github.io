@@ -957,6 +957,16 @@ ul, ol {
   margin-top: 4px;
 }
 
+.release-line {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.release-line a {
+  font-weight: 500;
+}
+
 .btn-sm {
   min-height: 44px;
   padding: 8px 18px;
@@ -1405,6 +1415,7 @@ ul, ol {
   .gallery,
   .lightbox,
   .project-actions,
+  .release-line,
   .more-link,
   .contact-actions,
   .site-footer {
