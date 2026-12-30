@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.muneermiller.pcpower",
+    "sha256_cert_fingerprints": ["0E:E8:B8:CF:17:BE:CA:3F:19:88:E4:38:1B:9B:4D:70:83:05:38:E5:85:FF:80:54:1D:E7:88:04:D6:4C:9C:CD"]
+  }
+}]

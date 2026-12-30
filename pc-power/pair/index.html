@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair your phone with PC Power</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.png">
+<style>
+  :root { --plate:#e6e9ea; --face:#f6f7f7; --edge:#c5ccd0; --ink:#1f2933; --dim:#5d6873; --on:#2b9466;
+    --display:"Bahnschrift","DIN Alternate","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; }
+  @media (prefers-color-scheme: dark) { :root { --plate:#1d2126; --face:#262b31; --edge:#3a4149; --ink:#e6eaed; --dim:#a3adb6; --on:#4cbf8b; } }
+  body { margin:0; background:var(--plate); color:var(--ink); font:17px/1.55 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:36px 20px 56px; }
+  img { width:64px; height:64px; border-radius:14px; }
+  h1 { font:600 30px/1.1 var(--display); margin:16px 0 10px; }
+  p { color:var(--dim); }
+  .go { display:block; text-align:center; text-decoration:none; background:var(--ink); color:var(--plate); border-radius:9px; padding:14px; font-weight:600; margin:22px 0 10px; }
+  ol li { margin-bottom:8px; }
+  a { color:var(--on); }
+</style></head>
+<body><main>
+<img src="../icon.png" alt="">
+<h1 id="title">Get PC Power on your phone first</h1>
+<p id="lede">This code pairs your phone with a PC. To use it, your phone needs the PC Power app.</p>
+<a class="go" id="get" href="https://github.com/MuneerMiller/pc-power/releases/latest/download/PCPower-Android.apk">Download PC Power for Android</a>
+<ol>
+  <li>Open the downloaded file and allow your browser to install apps when Android asks.</li>
+  <li>Scan the QR code on the PC again. PC Power opens with the PC filled in: tap Pair.</li>
+</ol>
+<p>Already have it? Update to the newest version, then scan again. <a href="../">More about PC Power</a></p>
+<script>
+  // The pairing code is after # and is never sent to this website. Remove it from the address bar too.
+  if (location.hash) history.replaceState(null, '', location.pathname);
+  if (!/android/i.test(navigator.userAgent)) {
+    document.getElementById('title').textContent = 'PC Power for Android';
+    document.getElementById('lede').textContent = 'Scan this code with an Android phone. The iPhone app is not out yet.';
+  }
+</script>
+</main></body></html>
